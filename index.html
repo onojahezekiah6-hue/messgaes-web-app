@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body><br>
+    <input type="text" name="" id="userId" placeholder="Input your 4 Digit ID">
+    <button onclick="setUserid()">Set Id</button>
+    <h1>MESSAGES</h1>
+    <!-- <button onclick="checkInbox()">Check Inbox</button> -->
+    <div class="inbox">
+        <div class="name" id="senderName">
+            
+        </div>
+        <div class="message-body" id="Message">
+            No Messages yet.....
+        </div>
+    </div>
+    <button class="m-wid-spawner">Send a Message</button>
+    <div class="message-widgets">
+        <input type="text" id="msgid" placeholder="Input the Reciever's ID">
+        <input type="text" placeholder="Type your name here" id="userName">
+        <input class="draft" id="draft" placeholder="Type your meessage here">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
